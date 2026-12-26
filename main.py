@@ -4,14 +4,15 @@ import os
 from pathlib import Path
 
 NOTE = (
-    "Please excuse him: I rang at 6:30, 6:39 and 6:48, he called "
-    "me a liar all three times, then hit snooze like I owed him money."
+    "Dear Ms. Patel, please excuse Daniel: I rang at 6:30, he bargained "
+    "for nine more minutes twice, then blamed me in the group chat "
+    "\u2014 I resign, effective tomorrow at 6:30."
 )
-RINGS = ("6:30", "6:39", "6:48")
+RINGS = ("6:30",)
 
 
 def main():
-    # The three ring times are the whole defence, so keep them honest.
+    # The ring time opens and closes the note, so keep it honest.
     for ring in RINGS:
         assert ring in NOTE, ring
     assert len(NOTE) <= 200 and "\n" not in NOTE
